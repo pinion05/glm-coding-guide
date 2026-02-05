@@ -1,0 +1,11 @@
+{
+  "name": "glm-coding-guide",
+  "version": "1.0.0",
+  "description": "Claude Code + GLM Coding Plan 완전 초보자 가이드",
+  "scripts": {
+    "start": "npx serve -p 3000 -s"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
